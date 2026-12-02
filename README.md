@@ -1,3 +1,6 @@
+## 시스템 구성도 (System Architecture)
+
+```mermaid
 flowchart LR
     %% 스타일 정의 (메인 컬러: 블루 계열 / 보조: 무채색)
     classDef coreHighlight fill:#E3F2FD,stroke:#1565C0,stroke-width:3px,color:#0D47A1,font-weight:bold
@@ -72,3 +75,4 @@ flowchart LR
     SHEDDING -. "후순위 포트 차단 명령 (MQTT)" .-> RELAY
     MARGIN -. "마진 임계치 도달 차단 (MQTT)" .-> RELAY
     RELAY -. "부하 차단 후 재계측 (피드백 루프)" .-> SENSOR
+```
